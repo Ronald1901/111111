@@ -1,0 +1,10 @@
+{
+  "profile": "QWENCODE_NATIVE_AUTHOR_TRANSFER",
+  "backend": "qwencode-native",
+  "backend_locked": true,
+  "qwen_code_native_model_fallbacks": true,
+  "global_quota_circuit_breaker": false,
+  "transient_rate_cooldown_seconds": 0,
+  "no_orchestrator_role_takeover": true,
+  "author_identity_gate_required": true
+}
